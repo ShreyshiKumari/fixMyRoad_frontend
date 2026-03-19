@@ -27,6 +27,7 @@ import Profile from './assets/screens/Profile';
 
 const Stack = createNativeStackNavigator();
 
+
 export default function App() {
   return (
     <NavigationContainer>
